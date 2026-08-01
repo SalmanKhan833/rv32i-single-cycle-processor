@@ -4,26 +4,26 @@ A 32-bit RISC-V RV32I single-cycle processor implemented in Verilog HDL and simu
 
 ## Features
 
-- 32-bit single-cycle datapath
-- Program counter
-- Instruction memory
-- Register file
-- Immediate generator
-- Main control unit
-- ALU control unit
-- Arithmetic Logic Unit
-- Data memory
-- Branch logic
-- Verilog testbench
+* 32-bit single-cycle datapath
+* Program counter
+* Instruction memory
+* Register file
+* Immediate generator
+* Main control unit
+* ALU control unit
+* Arithmetic Logic Unit
+* Data memory
+* Branch logic
+* Verilog testbench
 
 ## Supported Instructions
 
 Update this list according to your processor:
 
-- R-Type: `ADD`, `SUB`, `AND`, `OR`, `XOR`, `SLL`, `SRL`
-- I-Type: `ADDI`, `LW`
-- S-Type: `SW`
-- B-Type: `BEQ`
+* R-Type: `ADD`, `SUB`, `AND`, `OR`, `XOR`, `SLL`
+* I-Type: `ADDI`, `LW`
+* S-Type: `SW`
+* B-Type: `BEQ`
 
 ## Project Structure
 
@@ -33,16 +33,16 @@ rv32i-single-cycle-processor/
 ├── tb/         # Testbench files
 ├── docs/       # RTL diagram and simulation images
 ├── README.md
-└── .gitignore
+
 ```
 
 ## RTL Block Diagram
 
-![RTL Block Diagram](docs/rtl_block_diagram.png)
+!\[RTL Block Diagram](docs/rtl\_block\_diagram.png)
 
 ## Simulation Waveform
 
-![Simulation Waveform](docs/simulation_waveform.png)
+!\[Simulation Waveform](docs/simulation\_waveform.png)
 
 ## Assembly Test Program
 
@@ -113,15 +113,12 @@ x7 = 123
 
 ## Tools Used
 
-- Verilog HDL
-- Xilinx Vivado
-- Git
-- GitHub
+* Verilog HDL
+* Xilinx Vivado
+* Git
+* GitHub
 
 ## Author
 
-**Your Name**
+**Salman khan**
 
-## License
-
-This project is intended for educational use.
