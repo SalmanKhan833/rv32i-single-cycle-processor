@@ -38,11 +38,14 @@ rv32i-single-cycle-processor/
 
 ## RTL Block Diagram
 
-!\[RTL Block Diagram](docs/rtl\_block\_diagram.png)
+!\[RTL Block Diagram](docs/block\_diagram.png)
+!\[RTL Block Diagram](docs/block\_diagram.pdf)
 
 ## Simulation Waveform
 
-!\[Simulation Waveform](docs/simulation\_waveform.png)
+!\[Simulation Waveform](docs/simulation\_waveform1.png)
+!\[Simulation Waveform](docs/simulation\_waveform2.png)
+!\[Simulation Waveform](docs/simulation\_waveform3.png)
 
 ## Assembly Test Program
 
